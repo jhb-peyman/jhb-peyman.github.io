@@ -1134,6 +1134,11 @@ def cv_body(c, today):
     if c.get("presentations"):
         out.append("<h2>Conference Presentations</h2>" + "".join(f'<p class="apa">{segs_html(apa_talk(x, c))}</p>' for x in c["presentations"]))
 
+    if c.get("funding"):
+        out.append("<h2>Grants and Funded Projects</h2>" + "".join(
+            cv_row(gutter_date(x.get("cv_dates", "")), esc(x.get("cv_title") or x["title"]), esc(x.get("cv_org") or x.get("funder", "")),
+                   inline(x.get("cv_text") or x.get("role", "")))
+            for x in c["funding"]))
     if c.get("projects"):
         out.append("<h2>Research Projects</h2>" + "".join(
             cv_row(gutter_date(x["dates"]), esc(plain(x.get("cv_title") or x["title"])), esc(get(x, "org")), inline(x.get("cv_text") or get(x, "text")))
@@ -1322,6 +1327,10 @@ def build_docx(c, today, path):
         for x in c["presentations"]:
             apa_para(apa_talk(x, c))
 
+    if c.get("funding"):
+        h2("Grants and Funded Projects")
+        for x in c["funding"]:
+            row(gutter_text(x.get("cv_dates", "")), x.get("cv_title") or x["title"], x.get("cv_org") or x.get("funder", ""), x.get("cv_text") or x.get("role", ""))
     if c.get("projects"):
         h2("Research Projects")
         for x in c["projects"]:

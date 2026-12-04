@@ -930,6 +930,7 @@ cv_level = "Full professional proficiency (C2)"
 #  amount   short figure for the left column ("$2.44M"); leave out for a proposal
 #  status   e.g. "Funded" or "Submitted July 2026"
 #  link     where "Read more" goes on the page (an anchor such as #policy), optional
+#  cv_*     how the CV's "Grants and Funded Projects" section words the entry (cv_dates goes in the date column)
 [[funding]]
 title  = "Project SEMILLA"
 amount = "$2.44M"
@@ -937,12 +938,20 @@ status = "Funded"
 funder = "U.S. Department of Education, Office of English Language Acquisition (OELA)"
 role   = "Graduate research assistant, summer 2025, Center for Educational Opportunity Programs (CEOP), University of Kansas. Research synthesis and policy analysis on the Seal of Biliteracy, later published in *TESOL Quarterly*."
 link   = "#policy"
+cv_dates = "Summer 2025"
+cv_title = "Project SEMILLA (Supporting Educators, Math Instructors, and Language Learners for Advancement)"
+cv_org   = "U.S. Department of Education, Office of English Language Acquisition (OELA), $2.44 million"
+cv_text  = "Role: graduate research assistant, Center for Educational Opportunity Programs (CEOP), University of Kansas. Research synthesis and policy analysis on the Seal of Biliteracy, later published in *TESOL Quarterly*."
 
 [[funding]]
 title  = "U.S. Department of Labor grant proposal"
 status = "Submitted July 2026"
 funder = "with CEOP colleagues"
 role   = "Wrote the literature review and needs section."
+cv_dates = "July 2026"
+cv_title = "U.S. Department of Labor Grant Proposal (submitted)"
+cv_org   = "With colleagues at the Center for Educational Opportunity Programs (CEOP), University of Kansas"
+cv_text  = "Role: wrote the literature review and needs section."
 
 
 [[honors]]
