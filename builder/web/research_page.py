@@ -93,7 +93,7 @@ def page_research():
     toc = ('<p class="rs-toc2" aria-label="On this page">' + ' <span aria-hidden="true">·</span> '.join(
         f'<a href="#{k}">{t}</a>' for k, t in [('scoring', 'Scoring spoken English'), ('policy', 'Multilingual learners and policy'),
                                                ('ai', 'Generative AI and academic integrity'), ('other', 'Other work'),
-                                               ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software and runnable code')]) + '</p>')
+                                               ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software and interactive code')]) + '</p>')
 
     s1 = ('<h2 id="scoring">Scoring Spoken English</h2>' + projects('scoring')
           + refs([talk('site27'), talk('ncic26'), ref('acoustic'), ref('arxiv'), ref('rsquare'), ref('pipeline'), talk('scipie25')]))
@@ -212,7 +212,7 @@ def software_section():
             '<div class="snip-chart"><div class="snip-lab" id="codeH"></div><svg id="codeV" role="img" aria-label="Chart of the reported results"></svg><div class="snip-tip" id="codeTip"></div></div></div>'
             '<div class="snip-foot"><span class="snip-env"><i class="snip-dot" id="codeDot" aria-hidden="true"></i><span id="codeEnv"></span></span><span id="codeRef"></span></div>'
             '</div><figcaption id="codeC"></figcaption></figure>')
-    return ('<h2 id="software">Software and Runnable Code</h2>' + '<p class="sec-p">What I analyze with. Below, the core model of four studies is written out as a short sketch, '
+    return ('<h2 id="software">Software and Interactive Code</h2>' + '<p class="sec-p">What I analyze with. Below, the core model of four studies is written out as a short sketch, '
             'run, and shown with the results the paper reports.</p>'
             + grid + also + code
             + '<script>window.SNIP_ICONS=' + json.dumps(icons) + '</script><script src="assets/codepanel.js"></script>')
