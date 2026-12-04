@@ -93,7 +93,7 @@ def page_research():
     toc = ('<p class="rs-toc2" aria-label="On this page">' + ' <span aria-hidden="true">·</span> '.join(
         f'<a href="#{k}">{t}</a>' for k, t in [('scoring', 'Scoring spoken English'), ('policy', 'Multilingual learners and policy'),
                                                ('ai', 'Generative AI and academic integrity'), ('other', 'Other work'),
-                                               ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software')]) + '</p>')
+                                               ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software and runnable code')]) + '</p>')
 
     s1 = ('<h2 id="scoring">Scoring Spoken English</h2>' + projects('scoring')
           + refs([talk('site27'), talk('ncic26'), ref('acoustic'), ref('arxiv'), ref('rsquare'), ref('pipeline'), talk('scipie25')]))
@@ -152,7 +152,20 @@ def page_research():
             + ''.join(f'<div class="mg"><h3>{g}</h3><ul>' + ''.join(f'<li><span>{esc(a)}</span>{b}</li>' for a, b in rows) + '</ul></div>' for g, rows in M)
             )
 
-    body = title('Research') + f'<p class="lead">{md(R["statement"])}</p>' + intro + toc + s1 + s2 + s3 + s4 + meth + data_section(link_of) + software_section()
+    def funding():
+        rows = ''
+        for f in C.get('funding', []):
+            left = (f'<span class="fx-amt">{esc(f["amount"])}</span>' if f.get('amount') else '<span class="fx-amt fx-sub">Proposal</span>')
+            more = f' <a href="{attr(f["link"])}">Read more</a>' if f.get('link') else ''
+            rows += (f'<div class="fx-row"><div class="fx-l">{left}<span class="fx-st">{esc(f.get("status", ""))}</span></div>'
+                     f'<div class="fx-b"><b>{esc(f["title"])}</b>, {esc(f.get("funder", ""))}.<br>{md(f.get("role", ""))}{more}</div></div>')
+        ku = [h['name'] for h in C.get('honors', []) if h.get('note', '').strip() == 'University of Kansas']
+        if ku:
+            rows += (f'<div class="fx-row"><div class="fx-l"><span class="fx-amt fx-sub">Scholarships</span><span class="fx-st">University of Kansas</span></div>'
+                     f'<div class="fx-b">{esc("; ".join(ku))}.</div></div>')
+        return f'<section class="fx" aria-labelledby="fx-h"><h2 class="fx-h" id="fx-h">Funding and grants</h2>{rows}</section>' if rows else ''
+
+    body = title('Research') + f'<p class="lead">{md(R["statement"])}</p>' + intro + funding() + toc + s1 + s2 + s3 + s4 + meth + data_section(link_of) + software_section()
     return shell('research.html', 'Research', body, figs=True)
 
 
@@ -199,7 +212,7 @@ def software_section():
             '<div class="snip-chart"><div class="snip-lab" id="codeH"></div><svg id="codeV" role="img" aria-label="Chart of the reported results"></svg><div class="snip-tip" id="codeTip"></div></div></div>'
             '<div class="snip-foot"><span class="snip-env"><i class="snip-dot" id="codeDot" aria-hidden="true"></i><span id="codeEnv"></span></span><span id="codeRef"></span></div>'
             '</div><figcaption id="codeC"></figcaption></figure>')
-    return ('<h2 id="software">Software</h2>' + '<p class="sec-p">What I analyze with. Below, the core model of four studies is written out as a short sketch, '
+    return ('<h2 id="software">Software and Runnable Code</h2>' + '<p class="sec-p">What I analyze with. Below, the core model of four studies is written out as a short sketch, '
             'run, and shown with the results the paper reports.</p>'
             + grid + also + code
             + '<script>window.SNIP_ICONS=' + json.dumps(icons) + '</script><script src="assets/codepanel.js"></script>')

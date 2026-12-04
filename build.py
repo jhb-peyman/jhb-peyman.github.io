@@ -39,7 +39,7 @@ STATUS_ORDER = {"published": 0, "review": 1, "preprint": 2}
 STATUS_KEY = {"published": "pub", "review": "rev", "preprint": "pre"}
 CITE_KIND = {"published": "article", "review": "submitted", "preprint": "preprint"}
 PROPER = {"Python", "Microsoft", "Excel", "IBM", "SPSS", "MATLAB", "Stata", "Java", "JavaScript", "SQL", "Praat",
-          "Mplus", "Qualtrics", "Zotero", "NVivo", "Google", "English", "Spanish", "Arabic", "Farsi", "Persian"}
+          "Mplus", "Qualtrics", "Zotero", "NVivo", "Google", "English", "Spanish", "Arabic", "Farsi", "Persian", "Canvas", "Zoom"}
 
 
 class ContentError(Exception):
@@ -1192,7 +1192,7 @@ def cv_body(c, today):
             rows.append(f'<div class="hn"><span><b>{esc(name)}</b>{", " + esc(org) if org else ""}</span><span class="tm">{yr}</span></div>')
         out.append('<h2>Awards and Honors</h2><div class="hon">' + "".join(rows) + "</div>")
     if c.get("methods") or cv.get("methodological_training"):
-        out.append("<h2>Research Methods and Training</h2>")
+        out.append("<h2>Methods, Skills, and Training</h2>")
     for m in c.get("methods", []):
         out.append(f'<p class="plain"><b>{esc(m.get("cv_title") or m["title"])}:</b> {esc(lowfirst(method_items(m)))}.</p>')
     if cv.get("methodological_training"):
@@ -1388,7 +1388,7 @@ def build_docx(c, today, path):
             d.table([([([], None), ([d.run(name, b=True)] + ([d.run(", " + org)] if org else []), None),
                        ([d.run(yr, color=GRAY, sz=9.5)], "right")], 30)], [GUT, BODY - 900, 900])
     if c.get("methods") or cv.get("methodological_training"):
-        h2("Research Methods and Training")
+        h2("Methods, Skills, and Training")
     for m in c.get("methods", []):
         d.para([d.run((m.get("cv_title") or m["title"]) + ":", b=True), d.run(" " + lowfirst(method_items(m)) + ".")], left=GUT, after=60, keep_lines=True)
     if cv.get("methodological_training"):

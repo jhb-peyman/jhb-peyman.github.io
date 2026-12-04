@@ -226,6 +226,18 @@ h2+.pj{margin-top:6px}
 .pj h3{font:600 17px/1.4 var(--sans);letter-spacing:0;color:var(--ink)}
 .pj p,.sec-p{margin-top:6px;max-width:680px}
 .pj .fund{font-size:15px;color:var(--mute)}
+/* funding callout on the Research page */
+.fx{margin:26px 0 6px;padding:14px 18px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--soft)}
+.page .fx h2.fx-h,.fx-h{margin:0 0 6px;padding:0;border:0;font:500 12px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.fx-row{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:10px 0;border-top:1px solid var(--rule)}
+.fx-h + .fx-row{border-top:0}
+.fx-l{display:flex;flex-direction:column;gap:2px}
+.fx-amt{font:600 20px/1.15 var(--mono);color:var(--acc);letter-spacing:-.01em}
+.fx-amt.fx-sub{font-size:13.5px;line-height:1.5;color:var(--ink)}
+.fx-st{font:400 12px/1.4 var(--mono);color:var(--mute)}
+.fx-b{font-size:15px;line-height:1.55;color:var(--ink2)}
+.fx-b b{font-weight:600;color:var(--ink)}
+@media (max-width:560px){.fx{padding:12px 14px 4px}.fx-row{grid-template-columns:1fr;gap:4px}.fx-l{flex-direction:row;align-items:baseline;gap:10px}}
 .rs-fig{margin:22px 0 4px}
 .refs{margin-top:24px}
 .refs h4,.refs h3,.mg h4,.mg h3{font:600 15px/1.4 var(--sans);color:var(--ink);margin-bottom:6px}

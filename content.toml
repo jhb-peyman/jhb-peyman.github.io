@@ -55,7 +55,7 @@ contact_line = ["Peyman@KU.edu", "Lawrence, Kansas", "jhb-peyman.github.io", "Li
 research_interests = "Language assessment; automated speaking assessment; validity and fairness; responsible AI in education; explainable machine learning; L2 pronunciation; multilingual education and policy; Seal of Biliteracy; quantitative and mixed-methods educational research."
 teaching_header  = "University of Kansas"
 # CV teaching: the courses in every group except "Teaching Assistant" sit under the instructor-of-record line
-teaching_ior = { title = "Instructor of Record (primary instructor)", dates = "2023 to Present", org = "Department of Curriculum & Teaching", text = "Sole instructor of each course below, responsible for teaching and grading." }
+teaching_ior = { title = "Instructor of Record", dates = "2023 to Present", org = "Department of Curriculum & Teaching", text = "Sole instructor of each course below, responsible for teaching and grading. Align course outcomes and major assignments with the KSDE Standards for ESOL Educators and CAEP standards, and submit candidate assessment results each semester for the department’s program reports." }
 teaching_ta  = { title = "Graduate Teaching Assistant", dates = "Fall 2026", org = "Department of Curriculum & Teaching", text = "Assist the instructor of record in two statewide courses offered through the Kansas Blueprint for Literacy." }
 methodological_training = [
   { label = "Quantitative",  text = "EPSY 710 Introductory Statistical Analysis; EPSY 905 Fundamentals of Multivariate Modeling; SW 981 Advanced Quantitative Research Methods I; SW 983 Advanced Quantitative Research Methods II." },
@@ -170,10 +170,10 @@ cv_text  = "How the Seal of Biliteracy is put into practice, who earns it, and w
 id       = "kansas"
 strand   = "policy"
 dates    = "2026 to Present"
-title    = "English Learner Visibility in *Kansas Public Reporting*"
-site_title = "English learners in Kansas public reporting"
+title    = "English Learner Visibility in *Public Reporting*"
+site_title = "English learners in public reporting"
 site_text = "How districts report English learner results, which student groups become invisible, and how small cohort sizes create gaps in public data. I conceived and led the study at CEOP in summer 2026. Kansas withholds a subgroup result when fewer than ten students are tested. In our white paper, districts that publish English learner reading results enroll about 98% of the state’s English learners, yet only about 41% of the districts that serve them report: every city district, but only about a quarter of rural ones. Once enrollment is taken into account, the rural gap is no longer statistically significant: small numbers under a uniform threshold, rather than rurality as such, decide who goes unseen. The Kansas analysis is complete (white paper, August 2026; journal version under review), and the study is now extending to about ten more states with CEOP colleagues."
-cv_title = "English Learner Visibility in Kansas Public Reporting"
+cv_title = "English Learner Visibility in Public Reporting"
 text     = "How districts report English learner results, which student groups become invisible, and how small cohort sizes create gaps in public data. The Kansas analysis is complete (white paper, August 2026; journal version under review), and the study is now extending to about ten more states with CEOP colleagues."
 cv_text  = "How minimum group sizes keep English learner results out of district public reports. The Kansas analysis is done (white paper, August 2026; journal version under review), and the study is now expanding to about ten more states with CEOP colleagues."
 
@@ -212,6 +212,8 @@ cv_title = "B.A. in English Language & Literature"
 cv_dates = "2014-2019"
 org      = "University of Isfahan"
 place    = "Isfahan, Iran"
+text     = "Began undergraduate study at Hakim Sabzevari University (Sabzevar, Iran) in 2014; transferred to the University of Isfahan in 2016 after retaking the national university entrance exam."
+cv_text  = "Began undergraduate study at Hakim Sabzevari University (Sabzevar, Iran) in 2014; transferred to the University of Isfahan in 2016 after retaking the national university entrance exam."
 
 
 # ------------------------------------------------------------------ appointments
@@ -276,6 +278,16 @@ courses  = [
   { code = "E8012", title = "English as an Academic Language", level = "graduate", dates = "2020 to 2022" },
 ]
 cv_text  = "Taught general English to undergraduate and graduate students (about 250 teaching hours)."
+
+[[appointments]]
+dates    = "2016 to 2019"
+title    = "EFL Instructor"
+cv_title = "English as a Foreign Language (EFL) Instructor"
+cv_section = "teaching_iran"
+org      = "Sadr Institute of Higher Education"
+place    = "Isfahan, Iran"
+text     = "Taught IELTS and TOEFL preparation courses."
+site_text = "EFL instructor in Isfahan, teaching IELTS and TOEFL preparation courses."
 
 [[appointments]]
 dates    = "2014 to 2016"
@@ -675,11 +687,12 @@ place       = "Norman, OK"
 id          = "midtesol24"
 apa_title   = "EFL learners excel: Incidental grammar learning through audio-assisted reading"     # CV (APA 7): sentence-case title
 apa_format  = "Conference presentation"
-date        = "Oct 2024"
-cv_date     = "October 2024"
+date        = "Sep 2024"
+cv_date     = "September 2024"
 title       = "EFL Learners Excel: Incidental Grammar Learning through Audio-Assisted Reading"
-site_venue  = "MIDTESOL"
-cv_event    = "MIDTESOL"
+site_venue  = "MIDTESOL · Council Bluffs, IA"
+cv_event    = "MIDTESOL 2024 Conference"
+place       = "Council Bluffs, IA"
 
 
 # ------------------------------------------------------------------ teaching
@@ -733,7 +746,7 @@ terms    = "Spring 2024 to Fall 2026\nsix terms"
 cv_terms = "Spring 2024-Fall 2026 (6 terms)"
 taught   = ["Spring 2024", "Fall 2024", "Spring 2025", "Fall 2025", "Spring 2026", "Fall 2026"]
 short    = "ESOL approaches, elementary"
-summary  = "Teaching English learners in elementary and early childhood classrooms: who English learners are, the programs that serve them, core ESL methods, and building classroom materials."
+summary  = "Teaching English learners in elementary and early childhood classrooms, built on the SIOP Model, which I brought into the course. Each candidate develops one SIOP lesson plan step by step, with my feedback and one-on-one conferences, writes a philosophy of teaching, observes English learners in practicum, and teaches the lesson to the class as a demonstration."
 practicum = "I also supervised practicum placements in elementary schools in Lawrence, Topeka, Eudora and De Soto, Kansas."
 #  The schools list shows on the Teaching page, grouped by city. The map link is made from the name and city
 #  (add map = "https://..." to a school to use your own link). site is the school's own website.
@@ -751,6 +764,7 @@ schools = [
   { name = "Starside Elementary", city = "De Soto", site = "https://se.usd232.org/" },
 ]
 cv_practicum = "Supervised practicum placements in elementary schools in Lawrence, Topeka, Eudora, and De Soto, Kansas."
+cv_detail = "Introduced the SIOP Model and built the whole course on it: each candidate develops one SIOP lesson plan step by step with feedback and one-on-one conferences, writes a philosophy of teaching, observes English learners in practicum, and teaches the lesson as a demonstration. Supervised practicum placements in elementary schools in Lawrence, Topeka, Eudora, and De Soto, Kansas."
 
 [[teaching.courses]]
 code     = "C&T 331"
@@ -759,7 +773,8 @@ terms    = "Spring 2025 · Spring 2027 (scheduled)"
 cv_terms = "Spring 2025; Spring 2027 (scheduled)"
 taught   = ["Spring 2025", "Spring 2027"]
 short    = "ESOL approaches, secondary"
-summary  = "The same foundations for future middle and secondary teachers of every subject, so they can support the English learners in their classes."
+summary  = "The same foundations for future middle and secondary teachers of every subject, built on the SIOP Model, which I brought into the course: candidates plan SIOP lessons in their own content areas so they can support the English learners in their classes."
+cv_detail = "Introduced the SIOP Model and built the course on it: future middle and secondary teachers of every subject plan SIOP lessons in their own content areas."
 next     = "as instructor of record (Tuesdays and Thursdays, 2:00 to 3:15 pm)"
 note     = "Taught in Spring 2025 under its earlier title, *Instructional Approaches for ESOL Learners in the Middle/Secondary Classroom*."
 
@@ -842,6 +857,11 @@ title = "Qualitative research"
 cv_short = "Qualitative"
 items = ["Interview inquiry", "Thematic analysis", "Integrative review", "Policy and document analysis"]
 
+[[methods]]
+title = "Teaching technology"
+cv_short = "Teaching technology"
+items = ["Canvas LMS", "Google Workspace (Docs, Sheets, Calendar, Drive)", "Zoom"]
+
 
 # ------------------------------------------------------------------ peer review and service
 [peer_review]
@@ -906,6 +926,25 @@ cv_level = "Full professional proficiency (C2)"
 
 # ------------------------------------------------------------------ honors
 #  note: shown on the right of the website entry; cv_note is how the CV continues the line
+# ------------------------------------------------------------------ funding (Research page callout)
+#  amount   short figure for the left column ("$2.44M"); leave out for a proposal
+#  status   e.g. "Funded" or "Submitted July 2026"
+#  link     where "Read more" goes on the page (an anchor such as #policy), optional
+[[funding]]
+title  = "Project SEMILLA"
+amount = "$2.44M"
+status = "Funded"
+funder = "U.S. Department of Education, Office of English Language Acquisition (OELA)"
+role   = "Graduate research assistant, summer 2025, Center for Educational Opportunity Programs (CEOP), University of Kansas. Research synthesis and policy analysis on the Seal of Biliteracy, later published in *TESOL Quarterly*."
+link   = "#policy"
+
+[[funding]]
+title  = "U.S. Department of Labor grant proposal"
+status = "Submitted July 2026"
+funder = "with CEOP colleagues"
+role   = "Wrote the literature review and needs section."
+
+
 [[honors]]
 name = "School of Education Recognition Scholarship"
 note = "University of Kansas"
@@ -953,6 +992,26 @@ cv_note = "B.A. Public Entrance Exam  |  2016"
 #   org   = "Funder"
 #   place = ""
 #   text  = "One sentence about it."
+
+[[extra_sections]]
+title = "Professional Memberships"
+intro = ""
+
+  [[extra_sections.items]]
+  dates = ""
+  title = "American Association for Applied Linguistics (AAAL)"
+
+  [[extra_sections.items]]
+  dates = ""
+  title = "American Educational Research Association (AERA)"
+
+  [[extra_sections.items]]
+  dates = ""
+  title = "TESOL International Association"
+
+  [[extra_sections.items]]
+  dates = ""
+  title = "MIDTESOL (Mid-America TESOL)"
 
 
 # ------------------------------------------------------------------ contact and dossier
