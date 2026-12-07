@@ -71,7 +71,7 @@ text = "Assigned to teach C&T 331, *Instructional Approaches for ESOL Learners i
 
 [[news]]
 date = "Dec 2026"
-text = "Paper on acoustic gap placement in second-language read speech accepted for publication in *PLOS ONE*."
+text = "*Acoustic Gap Placement in Fixed-Passage Read Speech: A Comparison of Mandarin-L1 and American English-L1 Speakers* accepted for publication in *PLOS ONE*."
 link = "https://doi.org/10.48550/arXiv.2610.02582"
 link_label = "Read the preprint"
 
@@ -373,8 +373,8 @@ status     = "published"
 in_press   = true           # accepted December 2026; cited as (in press) until it has its own DOI
 year       = 2026
 topics     = ["speech"]
-title      = "Acoustic Gap Placement in Second-Language Read Speech Production"
-cite_title = "Acoustic gap placement in second-language read speech production"
+title      = "Acoustic Gap Placement in Fixed-Passage Read Speech: A Comparison of Mandarin-L1 and American English-L1 Speakers"
+cite_title = "Acoustic gap placement in fixed-passage read speech: A comparison of Mandarin-L1 and American English-L1 speakers"
 authors    = ["Peyman Jahanbin"]
 venue      = "PLOS ONE"
 doi        = "10.48550/arXiv.2610.02582"   # the arXiv preprint until PLOS ONE gives the article its own DOI
