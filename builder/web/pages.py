@@ -89,7 +89,7 @@ def venue(p):
 
 def kind(p):
     if p.get('kind') == 'artifact': return ['Research artifact']
-    if p['status'] == 'published': return ['Journal article']
+    if p['status'] == 'published': return ['Journal article'] + (['In press'] if p.get('in_press') else [])
     if p['status'] == 'review': return ['Manuscript', esc(p.get('label', 'In review'))]
     k = ['Preprint']
     if p.get('label') and 'under review' in p['label']:
@@ -121,7 +121,7 @@ def pub_li(p, filt=True):
     t = esc(raw)
     t = (f'<a class="tl" href="{attr(link)}">{t}</a>' if link else f'<span class="tl">{t}</span>') + stop(raw)
     acts = []
-    if p.get('doi'): acts.append(f'<a href="https://doi.org/{attr(p["doi"])}">DOI</a>')
+    if p.get('doi'): acts.append(f'<a href="https://doi.org/{attr(p["doi"])}">{"Preprint" if p.get("in_press") else "DOI"}</a>')
     elif p.get('url'): acts.append(f'<a href="{attr(p["url"])}">Article</a>')
     cite = f' data-cite="{p["id"]}"' if p['id'] in CITES and p.get('cite', True) else ''
     meta = f'<div class="meta"><span class="kind">{" · ".join(kind(p))}</span><span class="acts"{cite}>{"".join(acts)}</span></div>'
@@ -132,7 +132,7 @@ def pub_li(p, filt=True):
             extra = extra.replace(f'DOI {esc(p["osf"])}', f'DOI <a href="https://doi.org/{attr(p["osf"])}">{esc(p["osf"])}</a>')
     a = anim(p['id'])
     data = f' data-status="{p["status"]}" data-topics="{" ".join(p.get("topics", []))}"' if filt else ''
-    return (f'<li class="pub{" has-anim" if a else ""}"{data}>{a}<div>{apa_authors(p["id"], p["authors"])} ({p["year"]}). {t} {venue(p) or extra}{meta}</div></li>')
+    return (f'<li class="pub{" has-anim" if a else ""}"{data}>{a}<div>{apa_authors(p["id"], p["authors"])} ({"in press" if p.get("in_press") else p["year"]}). {t} {venue(p) or extra}{meta}</div></li>')
 
 # ------------------------------------------------------------- pages
 def page_home():

@@ -51,7 +51,7 @@
   function apa(r){
     var it=function(x){return '<i>'+x+'</i>'},au=apaAuthors(r.a),s;
     if(r.kind==='article'){
-      s=au+' ('+r.y+'). '+r.t+'. '+it(r.v);
+      s=au+' ('+(r.press?'in press':r.y)+'). '+r.t+'. '+it(r.v);
       if(r.vol)s+=', '+it(r.vol)+(r.iss?'('+r.iss+')':'');
       if(r.pp)s+=', '+r.pp.replace('-','\u2013');
       if(r.art)s+=', Article '+r.art;
@@ -79,6 +79,7 @@
       if(r.pp)f.push('pages = {'+r.pp.replace('-','--')+'}');
       if(r.art)f.push('eid = {'+r.art+'}');
       if(r.online)f.push('note = {Advance online publication}');
+      if(r.press)f.push('note = {In press}');
     }else if(r.kind==='submitted'){
       type='unpublished';f.push('note = {Manuscript submitted for publication}','year = {'+r.y+'}');
     }else if(r.kind==='talk'){

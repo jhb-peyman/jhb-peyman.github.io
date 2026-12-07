@@ -70,6 +70,12 @@ date = "Spring 2027"
 text = "Assigned to teach C&T 331, *Instructional Approaches for ESOL Learners in Secondary Schools*, as instructor of record, and C&T 821, *Assessment in Teaching English to Speakers of Other Languages*."
 
 [[news]]
+date = "Dec 2026"
+text = "Paper on acoustic gap placement in second-language read speech accepted for publication in *PLOS ONE*."
+link = "https://doi.org/10.48550/arXiv.2610.02582"
+link_label = "Read the preprint"
+
+[[news]]
 date = "Nov 2026"
 text = "Paper accepted at SITE 2027 (Society for Information Technology & Teacher Education) in Nashville, TN: *What Does an AI Score Justify?*, a peer-reviewed brief paper, to be presented March 2027."
 
@@ -337,6 +343,8 @@ label = "Corpus & discourse"
 #  date        when it came out, as "2026-10-08", "2026-10" or just "2026". The website lists papers newest first by this date.
 #  online      true if the paper is online but has no volume or issue yet (cited as
 #              "Advance online publication.")
+#  in_press    true for an accepted paper that is not out yet (cited as "(in press)"; doi can be
+#              the preprint's until the journal gives the article its own)
 #  label       small text before the venue, for example "Revised, in review"
 #  topics      any of the topic keys above
 #  cite        set to false to hide the cite buttons for an entry
@@ -361,20 +369,17 @@ cv_apa     = "Under review at *International Journal for Educational Integrity*.
 [[publications]]
 id         = "acoustic"
 date       = "2026-10-01"
-status     = "preprint"
+status     = "published"
+in_press   = true           # accepted December 2026; cited as (in press) until it has its own DOI
 year       = 2026
 topics     = ["speech"]
 title      = "Acoustic Gap Placement in Second-Language Read Speech Production"
 cite_title = "Acoustic gap placement in second-language read speech production"
 authors    = ["Peyman Jahanbin"]
-label      = "Preprint, under review at PLOS ONE (minor revisions)"
-venue      = "arXiv"
-cv_group   = "review"       # CV: listed under Manuscripts in Review (the arXiv DOI is given as the preprint)
-cv_apa     = "Under review at *PLOS ONE* (minor revisions). Preprint:"
-doi        = "10.48550/arXiv.2610.02582"
+venue      = "PLOS ONE"
+doi        = "10.48550/arXiv.2610.02582"   # the arXiv preprint until PLOS ONE gives the article its own DOI
 eprint     = "2610.02582"
 bibkey     = "jahanbin2026gap"
-cv_note    = "Preprint; under review at PLOS ONE (minor revisions)"
 
 [[publications]]
 id         = "beyond"

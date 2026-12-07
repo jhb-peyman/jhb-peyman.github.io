@@ -36,7 +36,7 @@ def page_research():
         elif p['status'] == 'review':
             note = esc(p.get('label', 'In review')).rstrip('.') + '.'
         note = f' <span class="rstat">{note}</span>' if note else ''
-        return f'<li>{apa_authors(pid, p["authors"])} ({p["year"]}). {t}{stop}{tail}{note}</li>'
+        return f'<li>{apa_authors(pid, p["authors"])} ({"in press" if p.get("in_press") else p["year"]}). {t}{stop}{tail}{note}</li>'
 
     def talk(tid):
         t = TALKS.get(tid)
