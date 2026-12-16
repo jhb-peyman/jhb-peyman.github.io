@@ -95,7 +95,10 @@ def page_research():
                                                ('ai', 'Generative AI and academic integrity'), ('other', 'Other work'),
                                                ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software and interactive code')]) + '</p>')
 
-    s1 = ('<h2 id="scoring">Scoring Spoken English</h2>' + projects('scoring')
+    s1 = ('<h2 id="scoring">Scoring Spoken English</h2>'
+          + '<p class="sec-p">When a machine grades spoken English, what is it actually responding to? I study the validity, '
+            'reliability, and fairness of automated speaking scores, and when they can be trusted.</p>'
+          + projects('scoring')
           + refs([talk('calico27'), talk('site27'), talk('ncic26'), ref('acoustic'), ref('arxiv'), ref('pipeline'), talk('scipie25')]))
 
     s2 = ('<h2 id="policy">Multilingual Learners and Policy</h2>' + projects('policy')
