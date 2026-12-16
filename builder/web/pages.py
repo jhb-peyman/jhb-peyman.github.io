@@ -150,7 +150,7 @@ def page_home():
 <button class="sp-ctrl" id="pauseS" type="button" aria-pressed="false">Pause</button><button class="sp-mic" id="micS" type="button" aria-pressed="false">{ic("mic")}<span>Try your own voice</span></button></div>
 <div class="viz" id="vizS" role="img" aria-label="Animated spectrogram with pitch, formants and word and phone tiers"><canvas id="specS"></canvas><canvas id="ovS" class="ov"></canvas><div class="tip" id="tipS"></div></div>
 <figcaption id="statS" aria-live="polite">A synthetic voice reading my research question, drawn as it speaks. The solid line is the pitch and the dotted marks are the formants. Hover, or touch and drag, to see the values.</figcaption></figure>'''
-    strands = [('scoring', 'Scoring spoken English', 'Where automated scores of spoken English agree with human raters, where they do not, and what in the recording carries a speaker\u2019s first language.'),
+    strands = [('scoring', 'Scoring spoken English', 'When a machine grades spoken English, what is it actually responding to? I study the validity, reliability, and fairness of automated speaking scores, and when they can be trusted.'),
                ('policy', 'Multilingual learners and policy', 'Who can earn the Seal of Biliteracy, and which English learners drop out of public data.'),
                ('ai', 'Generative AI and academic integrity', 'How students and universities judge the use of generative AI.')]
     research = (h2('Research') + '<ul class="strands">' + ''.join(
