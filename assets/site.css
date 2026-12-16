@@ -201,9 +201,7 @@ p+p{margin-top:10px}
 .spectro .sp-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .sp-title{font:600 13px/1 var(--mono);color:var(--ink)}
 .sp-mode{font:500 12px/1 var(--mono);color:var(--mute)}
-.sp-mode::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-right:7px;vertical-align:1px;}
 @keyframes sp-pulse{50%{opacity:.25}}
-@media (prefers-reduced-motion:reduce){.sp-mode::before{animation:none}}
 .sp-mic{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font:500 13px/1 var(--sans);color:var(--acc);padding:7px 0}
 .sp-mic:hover span{text-decoration:underline;text-underline-offset:3px}
 .sp-mic.on{color:var(--ink)}

@@ -277,7 +277,7 @@
   function holdThenResume(){clearTimeout(resumeT);resumeT=setTimeout(resumeSim,30000)}   // the visitor's picture stays at least 30 s after they finish
   function resumeSim(){
     if(player)return holdThenResume();
-    review=false;playBtn.hidden=true;btn.querySelector('span').textContent='Try your own voice';modeLab.textContent='simulated speech';note(null);start();
+    review=false;playBtn.hidden=true;btn.querySelector('span').textContent='Try your own voice';modeLab.textContent='';note(null);start();
   }
   function stopPlayback(){if(!player)return;try{player.src.stop()}catch(e){}try{player.ctx.close()}catch(e){}player=null;playX=-1;
     playBtn.classList.remove('on');playBtn.querySelector('span').textContent='Play back';overlay();holdThenResume()}

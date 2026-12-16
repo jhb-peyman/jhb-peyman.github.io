@@ -966,7 +966,7 @@ def apa_doi(doi):
 
 def apa_pub(x, c):
     """One publication as an APA 7 reference (journal article, submitted manuscript, preprint or software)."""
-    out = apa_author_segs(x["authors"], c) + [seg(f' ({"in press" if x.get("in_press") else x["year"]}). ')]
+    out = apa_author_segs(x["authors"], c) + [seg(f' ({"in press" if x.get("cv_in_press", x.get("in_press")) else x["year"]}). ')]
     title = curly(x.get("apa_title") or x.get("cite_title") or plain(x["title"]))
     grp = x.get("cv_group") or x["status"]
     if grp == "published":

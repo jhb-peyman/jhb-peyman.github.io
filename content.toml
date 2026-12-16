@@ -71,6 +71,10 @@ text = "Assigned to teach C&T 331, *Instructional Approaches for ESOL Learners i
 
 [[news]]
 date = "Dec 2026"
+text = "Paper accepted at CALICO 2027 at the University of Alaska Fairbanks (theme: *Languages in the Wild: Technology and Learning Beyond Walls*): *Agreement, Error, and Score Compression in Automated L2 Speaking Assessment*, to be presented May 2027."
+
+[[news]]
+date = "Dec 2026"
 text = "*Acoustic Gap Placement in Fixed-Passage Read Speech: A Comparison of Mandarin-L1 and American English-L1 Speakers* accepted for publication in *PLOS ONE*."
 link = "https://doi.org/10.48550/arXiv.2610.02582"
 link_label = "Read the preprint"
@@ -218,7 +222,6 @@ cv_title = "B.A. in English Language & Literature"
 cv_dates = "2014-2019"
 org      = "University of Isfahan"
 place    = "Isfahan, Iran"
-text     = "Began undergraduate study at Hakim Sabzevari University (Sabzevar, Iran) in 2014; transferred to the University of Isfahan in 2016 after retaking the national university entrance exam."
 cv_text  = "Began undergraduate study at Hakim Sabzevari University (Sabzevar, Iran) in 2014; transferred to the University of Isfahan in 2016 after retaking the national university entrance exam."
 
 
@@ -605,6 +608,19 @@ url       = "https://ceop.ku.edu/publications"
 #  event   the event's name in website citations, if it should differ from cv_event
 #  Add doi and the cite_* fields to give a presentation its own cite buttons (see the AERA one).
 [[presentations]]
+id          = "calico27"
+apa_title   = "Agreement, error, and score compression in automated L2 speaking assessment"     # CV (APA 7): sentence-case title
+apa_format  = "Paper presentation"
+format      = "Paper, accepted"
+event       = "CALICO 2027 Conference"
+date        = "May 2027"
+cv_date     = "May 18-22, 2027"
+title       = "Agreement, Error, and Score Compression in Automated L2 Speaking Assessment"
+site_venue  = "CALICO 2027 · University of Alaska Fairbanks, Fairbanks, AK · paper, accepted"
+cv_event    = "CALICO 2027 Conference, University of Alaska Fairbanks. Paper, accepted"
+place       = "Fairbanks, AK"
+
+[[presentations]]
 id          = "site27"
 apa_title   = "What does an AI score justify?"     # CV (APA 7): sentence-case title
 apa_format  = "Brief paper presentation"
@@ -964,8 +980,9 @@ name = "School of Education Recognition Scholarship"
 note = "University of Kansas"
 
 [[honors]]
-name = "ERB Karen Simmons Scholarship"
+name = "Karen Simmons Erb Scholarship"
 note = "University of Kansas"
+cv_note = "University of Kansas, 2026"
 
 [[honors]]
 name = "Ronald K. and Barbara D. Spry Student Support"
@@ -974,10 +991,12 @@ note = "University of Kansas"
 [[honors]]
 name = "Helen Rowles Hansen Scholarship"
 note = "University of Kansas"
+cv_note = "University of Kansas, 2026"
 
 [[honors]]
-name = "William S. Lashier Jr. Scholarship in Education"
+name = "William S. LaShier Jr. Scholarship in Education"
 note = "University of Kansas"
+cv_note = "University of Kansas, 2026"
 
 [[honors]]
 name = "Chancellor’s Distinguished Teaching Award"

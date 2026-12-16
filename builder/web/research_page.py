@@ -96,7 +96,7 @@ def page_research():
                                                ('methods', 'Methods'), ('data', 'Data'), ('software', 'Software and interactive code')]) + '</p>')
 
     s1 = ('<h2 id="scoring">Scoring Spoken English</h2>' + projects('scoring')
-          + refs([talk('site27'), talk('ncic26'), ref('acoustic'), ref('arxiv'), ref('rsquare'), ref('pipeline'), talk('scipie25')]))
+          + refs([talk('calico27'), talk('site27'), talk('ncic26'), ref('acoustic'), ref('arxiv'), ref('pipeline'), talk('scipie25')]))
 
     s2 = ('<h2 id="policy">Multilingual Learners and Policy</h2>' + projects('policy')
           + refs([ref('beyond'), talk('midtesol26'), WHITE, ref('toofew')]))
@@ -139,9 +139,9 @@ def page_research():
         ('Group comparisons with Bonferroni correction, MANOVA and canonical discriminant analysis', used('arxiv')),
       ]),
       ('Speech and machine learning', [
-        ('MFCC feature extraction and random forest classification, compared with McNemar’s test', used('arxiv', 'rsquare')),
+        ('MFCC feature extraction and random forest classification, compared with McNemar’s test', used('arxiv')),
         ('Forced alignment (Montreal Forced Aligner) with acoustic checks in Praat and Parselmouth', used('acoustic')),
-        ('Reproducible Python pipelines (librosa, scikit-learn)', used('rsquare')),
+        ('Reproducible Python pipelines (librosa, scikit-learn)', used('arxiv')),
       ]),
       ('Corpus and qualitative', [
         ('Corpus analysis with AntConc and WordSmith; chi-square comparisons', used('corpus')),
